@@ -541,5 +541,10 @@
         ]
       ]
     }
+  },
+  "storyFirst": {
+    "learnSize": 4,
+    "readReady": 0.85,
+    "tapCap": 3
   }
 }
